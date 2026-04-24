@@ -1,5 +1,6 @@
 package com.example.Project1;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
 @Component
@@ -8,9 +9,22 @@ public class Student1 {
  String name="Raghavendra";
  String city="HUbli";
 
- public Student1(){
-     super();
+ Laptop1 l1;
+ @Autowired
+    public Student1(Laptop1 l2){
+        l1=l2;
+    }
+
+ public void uselaptop(){
+     l1.work();
  }
+
+
+
+
+
+
+
     public int getRollno() {
         return rollno;
     }
